@@ -1,0 +1,17 @@
+body {
+ font-family: Arial;
+ background:#f5f5f5;
+ margin:0;
+}
+
+.container{
+ max-width:800px;
+ margin:auto;
+ background:white;
+ padding:30px;
+}
+
+.photo{
+ width:120px;
+ border-radius:50%;
+}
